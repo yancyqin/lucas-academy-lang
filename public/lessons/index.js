@@ -33,4 +33,5 @@ export const lessons = [
   {id: 'plato-garden-1', category: 'garden', title: {zh: '柏拉图学园 · 第 1 周', en: "Plato's Garden · Week 1"}, load: () => import('./plato-garden-1/index.js')},
   {id: 'plato-garden-2', category: 'garden', title: {zh: '柏拉图学园 · 第 2 周', en: "Plato's Garden · Week 2"}, load: () => import('./plato-garden-2/index.js')},
   {id: 'plato-garden-3', category: 'garden', title: {zh: '柏拉图学园 · 第 3 周', en: "Plato's Garden · Week 3"}, load: () => import('./plato-garden-3/index.js')},
+  {id: 'plato-garden-4', category: 'garden', title: {zh: '柏拉图学园 · 第 4 周', en: "Plato's Garden · Week 4"}, load: () => import('./plato-garden-4/index.js')},
 ];
