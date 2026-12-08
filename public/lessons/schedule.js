@@ -36,4 +36,10 @@ export const weeks = [
   {grade: 3, n: 6,
     title: {zh: 'Bella 想先学做一样', en: 'Bella Wants to Learn One Thing First'},
     readings: [{lesson: 'plato-garden-3'}]},
+  {grade: 3, n: 7,
+    title: {zh: '大家的新计划与夜宿山寺', en: 'Everyone’s New Plans and a Night at the Mountain Temple'},
+    readings: [
+      {lesson: 'plato-garden-5'},
+      {lesson: 'count-the-stars', parts: [1]},
+    ]},
 ];
