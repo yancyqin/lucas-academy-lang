@@ -42,4 +42,7 @@ export const weeks = [
       {lesson: 'plato-garden-5'},
       {lesson: 'count-the-stars', parts: [1]},
     ]},
+  {grade: 3, n: 8,
+    title: {zh: '这是谁的画？', en: 'Whose Picture Is This?'},
+    readings: [{lesson: 'plato-garden-6'}]},
 ];
